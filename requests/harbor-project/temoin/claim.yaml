@@ -1,0 +1,12 @@
+# Fichier BIDON — même forme qu'une demande, aucune donnée réelle.
+# Il sert uniquement à ce que le portier reconnaisse la demande comme relevant
+# d'une offre déclarée, et lui applique son contrôle.
+apiVersion: exemple.invalid/v1alpha1
+kind: Exemple
+metadata:
+  name: temoin
+  namespace: default
+  annotations:
+    platform.kratix.io/itop-ref: C-000000
+spec:
+  exemple: valeur
