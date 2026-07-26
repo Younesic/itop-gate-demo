@@ -7,6 +7,6 @@ metadata:
   name: temoin
   namespace: default
   annotations:
-    platform.kratix.io/itop-ref: C-000000
+    platform.kratix.io/itop-ref: C-000012
 spec:
-  exemple: valeur
+  exemple: valeur-demandee
