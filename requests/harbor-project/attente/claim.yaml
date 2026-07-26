@@ -1,0 +1,11 @@
+# Fichier BIDON — aucune donnée réelle. Sert à prouver qu'un contrôle « en
+# attente » bloque le merge tout autant qu'un rouge.
+apiVersion: exemple.invalid/v1alpha1
+kind: Exemple
+metadata:
+  name: attente
+  namespace: default
+  annotations:
+    platform.kratix.io/itop-ref: C-000017
+spec:
+  exemple: valeur
